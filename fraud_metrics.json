@@ -1,0 +1,1 @@
+{"Logistic Regression": {"Precision": 0.4803, "Recall": 0.8133, "F1": 0.604, "ROC-AUC": 0.9814, "PR-AUC": 0.7248}, "Random Forest": {"Precision": 0.9649, "Recall": 0.7333, "F1": 0.8333, "ROC-AUC": 0.9783, "PR-AUC": 0.8148}, "Gradient Boosting": {"Precision": 0.5938, "Recall": 0.76, "F1": 0.6667, "ROC-AUC": 0.9853, "PR-AUC": 0.7712}}
